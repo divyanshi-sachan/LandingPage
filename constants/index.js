@@ -170,15 +170,86 @@ const sliderLists = [
  },
 ];
 
+// Hero text (change only this to update hero copy — hero layout stays the same)
+const heroCopy = {
+  tagline: "Cool . Crisp . Classic",
+  subtitle: "Embrace the Vibe. Sip the Spirit.",
+  description:
+    "Every cocktail on our bar menu has handcrafted ingredients, made with fresh and flawless ingredients — designed to delight your senses.",
+  cta: "View Cocktails",
+};
+
+// New sections (below hero) — copy
+const section3DCopy = {
+  title: "Craft in Motion",
+  subtitle: "Where every pour tells a story.",
+};
+
+const sectionVideoCopy = {
+  title: "Behind the Bar",
+  subtitle: "See the craft in action.",
+};
+
+const sectionGalleryCopy = {
+  title: "Moments",
+  subtitle: "Fresh ingredients. Perfect pours.",
+};
+
+// The ART section (cocktail glass cutout + under-img)
+const artSectionCopy = {
+  title: "The ART",
+  tagline: "Sip-Worthy Perfection",
+  leftLines: [
+    "Fresh ingredients",
+    "Cream of the crop",
+    "Distinctive follow-through",
+    "As it pours.",
+  ],
+  bullets: ["Fork", "Clean", "Hard", "Room"],
+};
+
+// Signature pours (horizontal scroll)
+const signaturePoursCopy = {
+  title: "Signature Pours",
+  subtitle: "Scroll to explore.",
+};
+
+// About Us section
+const aboutSectionCopy = {
+  headline: "Our Story",
+  story:
+    "We believe the best drinks start with the finest ingredients and a passion for craft. Every pour is a moment worth savoring.",
+};
+
+// Asset paths for new sections (from public/readme, public/images, public/videos)
+const galleryImages = [
+  "/images/abt1.png",
+  "/images/abt2.png",
+  "/images/abt3.png",
+  "/images/abt4.png",
+  "/images/abt5.png",
+  "/images/under-img.jpg",
+  "/images/abt3.png",
+  "/images/abt4.png",
+];
+
 export {
- navLinks,
- cocktailLists,
- mockTailLists,
- profileLists,
- featureLists,
- goodLists,
- openingHours,
- storeInfo,
- socials,
- sliderLists,
+  navLinks,
+  cocktailLists,
+  mockTailLists,
+  profileLists,
+  featureLists,
+  goodLists,
+  openingHours,
+  storeInfo,
+  socials,
+  sliderLists,
+  heroCopy,
+  section3DCopy,
+  sectionVideoCopy,
+  sectionGalleryCopy,
+  artSectionCopy,
+  aboutSectionCopy,
+  signaturePoursCopy,
+  galleryImages,
 };

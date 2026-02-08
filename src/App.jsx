@@ -25,7 +25,7 @@ const App = () => {
           <Route path="/gsapscrolltrigger" element={<GsapScrollTrigger />} />
           <Route path="/gsaptext" element={<GsapText />} />
           <Route path="/guide" element={<Guide />} />
-          <Route path="/" element={<Home />} />
+          <Route path="/" element={<Home />} /> 
         </Routes>
       </Router>
     </div>
